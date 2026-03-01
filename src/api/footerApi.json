@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Find us",
+    "details": "Mardan, Pakistan"
+  },
+  {
+    "icon": "IoCallSharp",
+    "title": "Call us",
+    "details": "+92-370 5516525"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Mail us",
+    "details": "Khanma16101@gmail.com"
+  }
+]

@@ -6,12 +6,11 @@ A modern and interactive React + Vite application that fetches global alternativ
 
 Click here to view the live app
 
-📸 Preview
-🌍 Home Page
-<img src="public/imges/homepage.png" width="45%" />
+### 🌍 Home Page
+![Home Page](assets/homepage.png)
 
-🔍 Data View
-<img src="public/imges/data.png" width="45%" />
+### 🔍 Data View
+![Data View](assets/data.png)
 
 ✨ Features
 
